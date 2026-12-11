@@ -7,7 +7,7 @@
 
 set(PREFIX_ext_llamacpp "${EXTPREFIX}")
 
-set(LLAMA_CPP_GIT_TAG v0.6.0)
+set(LLAMA_CPP_GIT_TAG v1.1.1)
 
 # Match the flags: library only, CPU-only, and a
 # portable CPU baseline (GGML_NATIVE OFF) so the distributed binary does not
